@@ -1,0 +1,19 @@
+# Core deep learning framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Numerical computation
+numpy>=1.23
+scipy>=1.10
+
+# Image processing
+opencv-python>=4.7.0
+# Progress display
+tqdm
+
+# Matplotlib (for visualization, optional)
+matplotlib
+
+# Hyperspectral .mat data reading (MATLAB format)
+h5py
+scikit-learn
